@@ -454,6 +454,19 @@
    "uid": "unop3vg3x",
    "bookedAt": 1796269444652,
    "status": "booked"
+  },
+  "2026-12-05_1000": {
+   "id": "2026-12-05_1000",
+   "date": "2026-12-05",
+   "min": 600,
+   "time": "10:00",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Noakhali",
+   "asm": "Zahangir Alam",
+   "uid": "u520cr8l3",
+   "bookedAt": 1796269468795,
+   "status": "booked"
   }
  }
 }
