@@ -389,6 +389,19 @@
    "uid": "ub3cukvp1",
    "bookedAt": 1794368898937,
    "status": "done"
+  },
+  "2026-12-06_1000": {
+   "id": "2026-12-06_1000",
+   "date": "2026-12-06",
+   "min": 600,
+   "time": "10:00",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Kishorganj",
+   "asm": "MD.Habibur Rahman",
+   "uid": "uyo2e2z5c",
+   "bookedAt": 1796269279950,
+   "status": "booked"
   }
  }
 }
