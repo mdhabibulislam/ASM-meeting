@@ -493,6 +493,19 @@
    "uid": "u02mwc4vz",
    "bookedAt": 1796269632308,
    "status": "booked"
+  },
+  "2026-12-05_1130": {
+   "id": "2026-12-05_1130",
+   "date": "2026-12-05",
+   "min": 690,
+   "time": "11:30",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Thakurgaon",
+   "asm": "Dilip Kumar",
+   "uid": "u02mwc4vz",
+   "bookedAt": 1796269658583,
+   "status": "booked"
   }
  }
 }
