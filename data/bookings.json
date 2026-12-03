@@ -480,6 +480,19 @@
    "uid": "u520cr8l3",
    "bookedAt": 1796269562635,
    "status": "booked"
+  },
+  "2026-12-26_1130": {
+   "id": "2026-12-26_1130",
+   "date": "2026-12-26",
+   "min": 690,
+   "time": "11:30",
+   "month": "2026-12",
+   "window": "end",
+   "area": "Thakurgaon",
+   "asm": "Dilip Kumar",
+   "uid": "u02mwc4vz",
+   "bookedAt": 1796269632308,
+   "status": "booked"
   }
  }
 }
