@@ -402,6 +402,19 @@
    "uid": "uyo2e2z5c",
    "bookedAt": 1796269279950,
    "status": "booked"
+  },
+  "2026-12-09_1600": {
+   "id": "2026-12-09_1600",
+   "date": "2026-12-09",
+   "min": 960,
+   "time": "16:00",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Cumilla",
+   "asm": "Md Shahin",
+   "uid": "u88v7ohe7",
+   "bookedAt": 1796269320416,
+   "status": "booked"
   }
  }
 }
