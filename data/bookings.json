@@ -506,6 +506,19 @@
    "uid": "u02mwc4vz",
    "bookedAt": 1796269658583,
    "status": "booked"
+  },
+  "2026-12-08_1000": {
+   "id": "2026-12-08_1000",
+   "date": "2026-12-08",
+   "min": 600,
+   "time": "10:00",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Sylhet",
+   "asm": "Sree Bablu Chandra Ray",
+   "uid": "umpz6pf90",
+   "bookedAt": 1796269982820,
+   "status": "booked"
   }
  }
 }
