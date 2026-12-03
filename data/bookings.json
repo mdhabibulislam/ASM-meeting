@@ -532,6 +532,19 @@
    "uid": "u56vrypy9",
    "bookedAt": 1796269990312,
    "status": "booked"
+  },
+  "2026-12-06_1600": {
+   "id": "2026-12-06_1600",
+   "date": "2026-12-06",
+   "min": 960,
+   "time": "16:00",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Naogaon",
+   "asm": "Sonaton Kumar",
+   "uid": "u1305yzcg",
+   "bookedAt": 1796270110229,
+   "status": "booked"
   }
  }
 }
