@@ -428,6 +428,19 @@
    "uid": "u9hlewvm1",
    "bookedAt": 1796269362270,
    "status": "booked"
+  },
+  "2026-12-03_1215": {
+   "id": "2026-12-03_1215",
+   "date": "2026-12-03",
+   "min": 735,
+   "time": "12:15",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Rajshahi",
+   "asm": "Md.Nadim Islam",
+   "uid": "uw1ihdndh",
+   "bookedAt": 1796269436537,
+   "status": "booked"
   }
  }
 }
