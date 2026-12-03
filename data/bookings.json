@@ -467,6 +467,19 @@
    "uid": "u520cr8l3",
    "bookedAt": 1796269468795,
    "status": "booked"
+  },
+  "2026-12-27_1430": {
+   "id": "2026-12-27_1430",
+   "date": "2026-12-27",
+   "min": 870,
+   "time": "14:30",
+   "month": "2026-12",
+   "window": "end",
+   "area": "Pabna",
+   "asm": "Rasadul Islam",
+   "uid": "unop3vg3x",
+   "bookedAt": 1796269470561,
+   "status": "booked"
   }
  }
 }
