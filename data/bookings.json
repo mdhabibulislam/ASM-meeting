@@ -558,6 +558,19 @@
    "uid": "udv4xucya",
    "bookedAt": 1796270267048,
    "status": "booked"
+  },
+  "2026-12-09_1045": {
+   "id": "2026-12-09_1045",
+   "date": "2026-12-09",
+   "min": 645,
+   "time": "10:45",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Satkhira",
+   "asm": "Mehasan hasan",
+   "uid": "u15mrfqwr",
+   "bookedAt": 1796273654076,
+   "status": "booked"
   }
  }
 }
