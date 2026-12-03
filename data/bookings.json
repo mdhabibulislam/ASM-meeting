@@ -545,6 +545,19 @@
    "uid": "u1305yzcg",
    "bookedAt": 1796270110229,
    "status": "booked"
+  },
+  "2026-12-03_1430": {
+   "id": "2026-12-03_1430",
+   "date": "2026-12-03",
+   "min": 870,
+   "time": "14:30",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Sherpur",
+   "asm": "Md Anwar Hossen",
+   "uid": "udv4xucya",
+   "bookedAt": 1796270267048,
+   "status": "booked"
   }
  }
 }
