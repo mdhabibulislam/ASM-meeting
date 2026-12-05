@@ -597,6 +597,19 @@
    "uid": "u9yttjsqt",
    "bookedAt": 1796325086386,
    "status": "booked"
+  },
+  "2026-12-12_1430": {
+   "id": "2026-12-12_1430",
+   "date": "2026-12-12",
+   "min": 870,
+   "time": "14:30",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Lalmonirhat",
+   "asm": "Md Rafiul Islam",
+   "uid": "u8m8kuejh",
+   "bookedAt": 1796456616206,
+   "status": "booked"
   }
  }
 }
