@@ -623,6 +623,19 @@
    "uid": "uxnpmsu62",
    "bookedAt": 1796623117879,
    "status": "booked"
+  },
+  "2026-12-26_1045": {
+   "id": "2026-12-26_1045",
+   "date": "2026-12-26",
+   "min": 645,
+   "time": "10:45",
+   "month": "2026-12",
+   "window": "end",
+   "area": "Dhaka",
+   "asm": "Md. Akbar Ali",
+   "uid": "uxnpmsu62",
+   "bookedAt": 1796623143702,
+   "status": "booked"
   }
  }
 }
