@@ -610,6 +610,19 @@
    "uid": "u8m8kuejh",
    "bookedAt": 1796456616206,
    "status": "booked"
+  },
+  "2026-12-09_1130": {
+   "id": "2026-12-09_1130",
+   "date": "2026-12-09",
+   "min": 690,
+   "time": "11:30",
+   "month": "2026-12",
+   "window": "start",
+   "area": "Dhaka",
+   "asm": "Md. Akbar Ali",
+   "uid": "uxnpmsu62",
+   "bookedAt": 1796623117879,
+   "status": "booked"
   }
  }
 }
