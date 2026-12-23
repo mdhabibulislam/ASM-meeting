@@ -636,6 +636,19 @@
    "uid": "uxnpmsu62",
    "bookedAt": 1796623143702,
    "status": "booked"
+  },
+  "2026-12-27_1130": {
+   "id": "2026-12-27_1130",
+   "date": "2026-12-27",
+   "min": 690,
+   "time": "11:30",
+   "month": "2026-12",
+   "window": "end",
+   "area": "Bagherhat",
+   "asm": "Sohag Hosan",
+   "uid": "usk83cog0",
+   "bookedAt": 1798027358564,
+   "status": "booked"
   }
  }
 }
